@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprunt de livre - Bibliotheque</title>
+    <link rel="stylesheet" href="modif.css">
+</head>
+<div>
+    <header> 
+        <div class="container"></div>
+        <h1> Bibliotheque centrale</h1>
+        <h2> Formulaire d'emprunt</h2>
+    </header>
+    <form id="formEmprunt">  
+    <div>    <label for="nom">Nom de l'emprunteur :</label>
+        <input type="text" id="nom" placeholder="Ex: kamga yann" required></div>
+   <div>    <label for="carte"> Numero de carte bibliotheque :</label>
+        <input type="text" id="carte"placeholder="Ex: BIB-2026-001"required></div>
+        <label for="livre"> Choisir un livre :</label>
+        <select id="livre" required>
+        <option value="">-- selectionner un livre--</option>
+        <option value="L' etranger - Albert Camus">L'Etranger - Albert Camus</option>
+        <option value="Le Petit prince - Saint-Exupery">Le Petit prince - Saint Exupery></option>
+        <option value="les Miserables - Victor Hugo">Les miserables - Victor Hugo</option>
+        <option value="Une si longue lettre - Mariama Ba"> Une si longue lettre - mariama Ba </option>
+        <option value="L'Algebre pour debutants"> L'Algebre pour debutants</option>
+        </select>
+    <div>    <label for="dateEmprunt"> Date d' emprunt :</label>
+        <input type="date" id="dateEmprunt" required></div>
+    <div>    <label for="dateRetour"> Date de retour prevue :</label>
+        <input type="date" id="dateRetour" required></div>
+        <button type="submit"> Valider l' emprunt </button>
+        </form>
+        <div id="message"></div>
+        <h2> Catalogue Disponible</h2>
+        <table> 
+            <tr> 
+                <th>Titre</th>
+                <th>Auteur</th>
+                <th>Statut</th>
+            </tr>
+            <tr> 
+                <td>L'Etranger</td>
+                <td>Albert Camus</td>
+                <td class="dispo">Disponible</td>
+            </tr>
+            <tr> 
+                <td>Les miserables</td>
+                <td>Victor Hugo</td>
+                <td class="indispo"> Emprunte</td>
+            </tr>
+            <tr> 
+                <td>Une si longue lettre</td>
+                <td>Mariama Ba</td>
+                <td class="dispo">Disponible</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
