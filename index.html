@@ -1,4 +1,97 @@
-<h1>bonjour, c'est mon premier projet !</h1>
-<title>Mon Blog</title>
-<p>mes premiers pas avec git</p>
-<p>plateforme</p>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="modif.css">
+    <title>Formulaire d'enregistrement</title>
+</head>
+<body>
+     <h1>LA SOURCE BIBLIOTHEQUE</h1>
+     <nav>
+        <a href="adherent.html">Adhérents</a>
+        <a href="stock.html">Stock des livres</a>
+        <a href="emprunt.html">Emprunts</a>
+     </nav>
+     <h2 id="titre-principal">ENREGISTREMENT D'UN NOUVEL ADHERENT</h2>
+<form action="#" method="post">
+    <header><h3>1. INFORMATIONS PERSONNELLES</h3></header>
+    <div class="cadre-photo" onclick="document.getElementById('photo').click()">
+        <img id="cadre-photo" style=" width: 200px; height: 200px; color: beige;"><br>
+    </div><br>
+    <input type="file" id="photo" accept="image/*" style="display: none;">
+    </div>
+    
+    
+    
+    <div class="champ">
+        <label for="numéro carte">N°carte</label>
+        <input type="text" size="60" id="numéro de carte" name="numéro carte" role="table">
+    </div>
+    
+    
+    <p class="intro">
+        <div class="champ">
+        <label for="nom">Nom  </label>
+        <input type="text" size="60" id="nom" name="nom" required>
+        </div>
+    </p>
+    <p>
+        <label for="prénom">Prénom</label>
+        <input type="text" size="60" id="prenom" name="prenom" required>
+    </p>
+    <p>
+        <label for="date de naissance">Date de naissance</label>
+        <div class="date-naissance">
+        <input type="date" name="date-naissance" required>
+        </div>
+    </p>
+    <p>
+        <label for="sexe">Sexe :</label>
+        <label for="homme">Homme</label>
+        <input type="radio" name="sexe">
+        <label for="femme">Femme</label>
+        <input type="radio" name="sexe">
+    </p>
+    <P> 
+        <label for="numéro de Tél">N° de tél</label>
+        <input type="numéro de Téléphone" size="60" id="numéro de Téléphone" name="numéro de Téléphone">
+    </P>
+    <p>
+        <label for="e-mail">Adresse e-mail</label>
+        <input type="e-mail" size="60" id="e-mail" name="email" required>
+    </p>
+    <p>
+        <div class="champ">
+        <label for="text">Mot de passe</label>
+        <input type="text" size="60" id="mdp" name="mdp" required>
+    </p>
+     <p>
+        <div class="date d'inscription">
+             <label for="date d'inscription">Date d'inscription :</label>
+             <input type="date" name="date d'inscription" required>
+         </div>
+    </p>
+     <p>
+         <label for="type d'adhérent">Type d'adhérent :</label>
+         <select id="type d'adhérent" name="type d'adhérent">
+             <option value="étudiant"> étudiant</option>
+             <option value="enseignant">enseignant</option>
+             <option value="externe"> externe</option>
+         </select>
+         </p>
+    <header><h3>2. PLAN D'ABONNEMENT</h3></header>
+    <p>
+         <label for="abonnement">Abonnement :</label>
+         <select id="abonnement" name="abonnement">
+             <option value="mensuel">mensuel</option>
+             <option value="trimestriel">trimestriel</option>
+             <option value="annuel">annuel</option>
+         </select>
+         </p>
+    </p>
+    <p>
+        <button type="submit">S'inscrire</button>
+    </p>
+</form>
+</body>
+</html>
